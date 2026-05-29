@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+@layer base {
+  :root {
+    --background: 230 20% 4%;
+    --foreground: 220 20% 95%;
+    --card: 230 15% 7%;
+    --card-foreground: 220 20% 95%;
+    --popover: 230 15% 7%;
+    --popover-foreground: 220 20% 95%;
+    --primary: 195 100% 50%;
+    --primary-foreground: 230 20% 4%;
+    --secondary: 230 10% 14%;
+    --secondary-foreground: 220 20% 95%;
+    --muted: 230 10% 14%;
+    --muted-foreground: 220 10% 55%;
+    --accent: 195 100% 50%;
+    --accent-foreground: 230 20% 4%;
+    --destructive: 0 70% 50%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 230 10% 18%;
+    --input: 230 10% 14%;
+    --ring: 195 100% 50%;
+    --radius: 0.75rem;
+
+    --o-color: 280 80% 60%;
+    --c-color: 45 100% 55%;
+    --e-color: 0 80% 55%;
+    --a-color: 145 70% 45%;
+    --n-color: 260 60% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+}
+
+@layer utilities {
+  .font-mono {
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
